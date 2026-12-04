@@ -3,4 +3,4 @@ A 3D model of a helical bevel gear created as an introductory exercise to learn 
 
 ## Reference
 The model was created by following this tutorial:
-https://www.youtube.com/watch?v=VihInzgm0QA
+[SolidWorks tutorial | How to make a Helical Bevel Gear in SolidWorks](https://www.youtube.com/watch?v=VihInzgm0QA)
