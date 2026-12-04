@@ -1,0 +1,1 @@
+# Solidworks-self-study
